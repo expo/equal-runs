@@ -1,0 +1,6 @@
+name = "equal-runs"
+version = "0.1.0"
+defaultTargets = ["EqualRuns"]
+
+[[lean_lib]]
+name = "EqualRuns"
