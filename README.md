@@ -42,7 +42,12 @@ lake env leanchecker --fresh EqualRuns
 
 ## Papers
 
-Two papers by James Ide that describe these results are in preparation.
+Two papers by James Ide, posted as preprints on Zenodo in December 2026, describe these results:
+
+- [Equal runs minimize every nondecreasing cost of recent matches](https://doi.org/10.5281/zenodo.25547838)
+- [The maximum cut of every power of a cycle and of a path](https://doi.org/10.5281/zenodo.25548152)
+
+Both cite commit `3c864ee`, the version of this repository that they describe.
 
 ## How this was made
 
